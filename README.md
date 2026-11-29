@@ -1,54 +1,56 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/footcap)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/footcap?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/footcap?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/BsmRYjW4csw?style=social)](https://youtu.be/BsmRYjW4csw)
+# Yaswanth Infotech — Footcap Footwear eCommerce Website
 
-  <br />
-  <br />
+A fully responsive footwear eCommerce website built by **Yaswanth Infotech** with HTML, CSS and JavaScript. It works on all devices and is used for learning and client demos.
 
-  <h2 align="center">Footcap - eCommerce website</h2>
+## Preview
 
-  Footcap is fully responsive ecommerce website, <br />Responsive for all devices, built using HTML, CSS, and JavaScript.
+![Footcap desktop preview](./readme-images/desktop.png "Desktop preview")
 
-  <a href="https://codewithsadee.github.io/footcap/"><strong>➥ Live Demo</strong></a>
+## Project structure
 
-</div>
-
-<br />
-
-### Demo Screeshots
-
-![Footcap Desktop Demo](./readme-images/desktop.png "Desktop Demo")
-
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-### Run Locally
-
-To run **Footcap** locally, run this command on your git bash:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/footcap.git
+```
+.
+├── index.html          # Storefront page
+├── assets/
+│   ├── css/            # Stylesheets
+│   ├── images/         # Hero banner, product, service, sponsor and Instagram images
+│   └── js/
+│       └── script.js   # Front-end behaviour
+├── favicon.svg         # Browser tab icon
+├── style-guide.md      # Colours and font links used in the design
+├── index.txt           # Page text notes
+├── readme-images/      # Screenshots used in this README
+└── README.md
 ```
 
-Windows:
+## Design reference
 
-```bash
-git clone https://github.com/codewithsadee/footcap.git
-```
+`style-guide.md` lists the colour variables and the Google Fonts (Josefin Sans and Roboto) and Ionicons links used on the site.
 
-### Contact
+## Run it locally
 
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+No build step or dependencies are needed.
 
-### License
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/KoriviYaswanth2005/Foot-Cap-Store-Web.git
+   cd Foot-Cap-Store-Web
+   ```
+2. Open `index.html` in a browser, or serve the folder with VS Code Live Server.
 
-This project is **free to use** and does not contains any license.
+An internet connection is needed for the Google Fonts and Ionicons links.
+
+## Customising
+
+- **Brand name and text:** edit the header, hero and footer in `index.html`. The page title currently reads "SUMANIFOOTCAP - Find your footware".
+- **Colours:** update the colour variables listed in `style-guide.md`, then the matching values in the stylesheet.
+- **Product images:** replace the files in `assets/images/` and update the matching `<img>` tags.
+
+## Credits
+
+- Original eCommerce template: **Footcap** by [codewithsadee](https://www.twitter.com/codewithsadee). The original README describes it as free to use and without a stated licence.
+- Adapted and maintained by **Yaswanth Infotech**.
+
+## Licence
+
+The original template does not state a licence. Confirm usage rights with the original author before publishing or using this site commercially. Changes made by Yaswanth Infotech are © Yaswanth Infotech. All rights reserved.
