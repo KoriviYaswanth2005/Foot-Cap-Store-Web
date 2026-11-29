@@ -48,8 +48,8 @@ An internet connection is needed for the Google Fonts and Ionicons links.
 
 ## Credits
 
-- Original eCommerce template: **Footcap** by [codewithsadee](https://www.twitter.com/codewithsadee). The original README describes it as free to use and without a stated licence.
-- Adapted and maintained by **Yaswanth Infotech**.
+- **Template:** Footcap by [codewithsadee](https://www.twitter.com/codewithsadee). The original template is free to use and has no stated licence.
+- **Adapted by:** Yaswanth Infotech
 
 ## Licence
 
