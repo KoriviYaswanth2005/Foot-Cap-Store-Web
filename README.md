@@ -48,7 +48,7 @@ An internet connection is needed for the Google Fonts and Ionicons links.
 
 ## Credits
 
-- **Template:** Footcap by [codewithsadee](https://www.twitter.com/codewithsadee). The original template is free to use and has no stated licence.
+- **Template:** Footcap by Korivi Yaswanth. The original template is free to use and has no stated licence.
 - **Adapted by:** Yaswanth Infotech
 
 ## Licence
