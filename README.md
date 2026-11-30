@@ -2,6 +2,10 @@
 
 A fully responsive footwear eCommerce website built by **Yaswanth Infotech** with HTML, CSS and JavaScript. It works on all devices and is used for learning and client demos.
 
+## Live demo
+
+View the site: https://foot-cap-store-web.vercel.app/
+
 ## Preview
 
 ![Footcap desktop preview](./readme-images/desktop.png "Desktop preview")
